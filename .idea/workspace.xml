@@ -2,9 +2,9 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="38f3d8e0-9a28-48c8-821d-644c1f86fcf9" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/CS.11.05-Lab-5.1.iml" beforeDir="false" afterPath="$PROJECT_DIR$/CS.11.05-Lab-5.1.iml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/ArrayUtility.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ArrayUtility.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/ArrayUtilityTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ArrayUtilityTest.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -21,25 +21,115 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;yixiang2029-ai&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/yixiang2029-ai/CS.11.05-Lab-5.1.git&quot;,
+    &quot;accountId&quot;: &quot;baa75ba7-2d04-4acc-92d8-764100378179&quot;
+  }
+}</component>
   <component name="MarkdownSettingsMigration">
     <option name="stateVersion" value="1" />
   </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1,
+  &quot;fromUser&quot;: false
+}</component>
   <component name="ProjectId" id="2Xv5U0oHUFy7pqBWSIuYiUC3bxB" />
-  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "Application.ArrayUtility.executor": "Run",
     "Downloaded.Files.Path.Enabled": "false",
+    "JUnit.ArrayUtilityTest.average.executor": "Run",
+    "JUnit.ArrayUtilityTest.executor": "Run",
+    "JUnit.ArrayUtilityTest.print.executor": "Run",
+    "JUnit.ArrayUtilityTest.sum.executor": "Run",
     "Repository.Attach.Annotations": "false",
     "Repository.Attach.JavaDocs": "false",
     "Repository.Attach.Sources": "false",
     "RunOnceActivity.OpenProjectViewOnStart": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true"
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "master",
+    "kotlin-language-version-configured": "true"
   }
 }]]></component>
+  <component name="RunManager" selected="JUnit.ArrayUtilityTest">
+    <configuration name="ArrayUtility" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="ArrayUtility" />
+      <module name="CS.11.05-Lab-5.1" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ArrayUtilityTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="CS.11.05-Lab-5.1" />
+      <option name="PACKAGE_NAME" value="" />
+      <option name="MAIN_CLASS_NAME" value="ArrayUtilityTest" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ArrayUtilityTest.average" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="CS.11.05-Lab-5.1" />
+      <option name="PACKAGE_NAME" value="" />
+      <option name="MAIN_CLASS_NAME" value="ArrayUtilityTest" />
+      <option name="METHOD_NAME" value="average" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ArrayUtilityTest.print" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="CS.11.05-Lab-5.1" />
+      <option name="PACKAGE_NAME" value="" />
+      <option name="MAIN_CLASS_NAME" value="ArrayUtilityTest" />
+      <option name="METHOD_NAME" value="print" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ArrayUtilityTest.sum" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="CS.11.05-Lab-5.1" />
+      <option name="PACKAGE_NAME" value="" />
+      <option name="MAIN_CLASS_NAME" value="ArrayUtilityTest" />
+      <option name="METHOD_NAME" value="sum" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="JUnit.ArrayUtilityTest" />
+        <item itemvalue="JUnit.ArrayUtilityTest.print" />
+        <item itemvalue="JUnit.ArrayUtilityTest.average" />
+        <item itemvalue="JUnit.ArrayUtilityTest.sum" />
+        <item itemvalue="Application.ArrayUtility" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-34e2839f716b-intellij.indexing.shared.core-IU-262.9437.185" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.9437.185" />
+      </set>
+    </attachedChunks>
+  </component>
   <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
@@ -51,6 +141,9 @@
     </task>
     <servers />
   </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
   <component name="Vcs.Log.Tabs.Properties">
     <option name="TAB_STATES">
       <map>
@@ -61,5 +154,37 @@
         </entry>
       </map>
     </option>
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/ArrayUtilityTest.java</url>
+          <line>434</line>
+          <option name="timeStamp" value="9" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" log-message="true" suspend="NONE" type="java-line">
+          <url>file://$PROJECT_DIR$/src/ArrayUtilityTest.java</url>
+          <line>442</line>
+          <log-expression expression="import org.junit.jupiter.api.AfterEach;&#10;import org.junit.jupiter.api.BeforeEach;&#10;&#10;import static org.junit.jupiter.api.Assertions.*;&#10;&#10;class ArrayUtilityTest {&#10;&#10;    private int[] arrayOne;&#10;    private int[] arrayTwo;&#10;    private int[] arrayThree;&#10;&#10;    private String[] arrayFour;&#10;&#10;    @BeforeEach&#10;    void setUp() {&#10;        arrayOne = new int[]{1, 2, 3, 4, 5, 6, 7, 8, 9, 10};&#10;        arrayTwo = new int[]{12, 13, 3, 21, 18, 35, 20, 8, 15, 16};&#10;        arrayThree = new int[]{12,14,9};&#10;        arrayFour = new String[]{&quot;What&quot;, &quot;IS&quot;, &quot; the&quot;, &quot;secret&quot;, &quot;sauCE&quot;, &quot;?&quot;};&#10;    }&#10;&#10;    @AfterEach&#10;    void tearDown() {&#10;        arrayOne = null;&#10;        arrayTwo = null;&#10;        arrayThree = null;&#10;        arrayFour = null;&#10;    }&#10;&#10;    @org.junit.jupiter.api.Test&#10;    void print() {&#10;        System.out.print(&quot;Array One: &quot;);&#10;        ArrayUtility.print(arrayOne);&#10;        System.out.print(&quot;Array Two: &quot;);&#10;        ArrayUtility.print(arrayTwo);&#10;        System.out.print(&quot;Array Three: &quot;);&#10;        ArrayUtility.print(arrayThree);&#10;    }&#10;&#10;    @org.junit.jupiter.api.Test&#10;    void sum() {&#10;        int sumOne = ArrayUtility.sum(arrayOne);&#10;        int sumTwo = ArrayUtility.sum(arrayTwo);&#10;        int sumThree = ArrayUtility.sum(arrayThree);&#10;        assertEquals(55, sumOne);&#10;        assertEquals(161, sumTwo);&#10;        assertEquals(35, sumThree);&#10;    }&#10;&#10;    @org.junit.jupiter.api.Test&#10;    void average() {&#10;        double averageOne = ArrayUtility.average(arrayOne);&#10;        double averageTwo = ArrayUtility.average(arrayTwo);&#10;        double averageThree = ArrayUtility.average(arrayThree);&#10;&#10;        assertEquals(5.5, averageOne);&#10;        assertEquals(16.1, averageTwo);&#10;        assertEquals(11.66, averageThree);&#10;&#10;        System.out.println(averageOne);&#10;        System.out.println(averageTwo);&#10;        System.out.println(averageThree);&#10;&#10;    }&#10;&#10;    @org.junit.jupiter.api.Test&#10;    void minimum() {&#10;&#10;        int minOne = ArrayUtility.minimum(arrayOne);&#10;        int minTwo = ArrayUtility.minimum(arrayTwo);&#10;        int minThree = ArrayUtility.minimum(arrayThree);&#10;&#10;        assertEquals(1, minOne);&#10;        assertEquals(3, minTwo);&#10;        assertEquals(9, minThree);&#10;&#10;        System.out.println(minOne);&#10;        System.out.println(minTwo);&#10;        System.out.println(minThree);&#10;&#10;    }&#10;&#10;    @org.junit.jupiter.api.Test&#10;    void maximum() {&#10;&#10;        int maxOne = ArrayUtility.maximum(arrayOne);&#10;        int maxTwo = ArrayUtility.maximum(arrayTwo);&#10;        int maxThree = ArrayUtility.maximum(arrayThree);&#10;&#10;        assertEquals(10, maxOne);&#10;        assertEquals(35, maxTwo);&#10;        assertEquals(14, maxThree);&#10;&#10;        System.out.println(maxOne);&#10;        System.out.println(maxTwo);&#10;        System.out.println(maxThree);&#10;    }&#10;&#10;    @org.junit.jupiter.api.Test&#10;    void evenCount() {&#10;&#10;        int evenCountOne = ArrayUtility.evenCount(arrayOne);&#10;        int evenCountTwo = ArrayUtility.evenCount(arrayTwo);&#10;        int evenCountThree = ArrayUtility.evenCount(arrayThree);&#10;&#10;        assertEquals(5, evenCountOne);&#10;        assertEquals(5, evenCountTwo);&#10;        assertEquals(2, evenCountThree);&#10;&#10;        System.out.println(evenCountOne);&#10;        System.out.println(evenCountTwo);&#10;        System.out.println(evenCountThree);&#10;    }&#10;&#10;    @org.junit.jupiter.api.Test&#10;    void reverseOne() {&#10;&#10;        int[] reversedOne = ArrayUtility.reverseOne(arrayOne);&#10;        int[] reversedTwo = ArrayUtility.reverseOne(arrayTwo);&#10;        int[] reversedThree = ArrayUtility.reverseOne(arrayThree);&#10;&#10;        System.out.print(&quot;Array One: &quot;);&#10;        ArrayUtility.print(arrayOne);&#10;        System.out.print(&quot;Array One Reversed: &quot;);&#10;        ArrayUtility.print(reversedOne);&#10;        System.out.println();&#10;        System.out.print(&quot;Array Two: &quot;);&#10;        ArrayUtility.print(arrayTwo);&#10;        System.out.print(&quot;Array Two Reversed: &quot;);&#10;        ArrayUtility.print(reversedTwo);&#10;        System.out.println();&#10;        System.out.print(&quot;Array Three: &quot;);&#10;        ArrayUtility.print(arrayThree);&#10;        System.out.print(&quot;Array Three Reversed: &quot;);&#10;        ArrayUtility.print(reversedThree);&#10;&#10;        assertEquals(10, reversedOne[0]);&#10;        assertEquals(9, reversedOne[1]);&#10;        assertEquals(8, reversedOne[2]);&#10;        assertEquals(7, reversedOne[3]);&#10;        assertEquals(6, reversedOne[4]);&#10;        assertEquals(5, reversedOne[5]);&#10;        assertEquals(4, reversedOne[6]);&#10;        assertEquals(3, reversedOne[7]);&#10;        assertEquals(2, reversedOne[8]);&#10;        assertEquals(1, reversedOne[9]);&#10;&#10;        assertEquals(16, reversedTwo[0]);&#10;        assertEquals(15, reversedTwo[1]);&#10;        assertEquals(8, reversedTwo[2]);&#10;&#10;&#10;&#10;    }&#10;&#10;    @org.junit.jupiter.api.Test&#10;    void reverseTwo() {&#10;&#10;        System.out.print(&quot;Array One: &quot;);&#10;        ArrayUtility.print(arrayOne);&#10;        System.out.print(&quot;Array One Reversed: &quot;);&#10;        ArrayUtility.reverseTwo(arrayOne);&#10;        ArrayUtility.print(arrayOne);&#10;&#10;        System.out.println();&#10;&#10;        System.out.print(&quot;Array Two: &quot;);&#10;        ArrayUtility.print(arrayTwo);&#10;        System.out.print(&quot;Array Two Reversed: &quot;);&#10;        ArrayUtility.reverseTwo(arrayTwo);&#10;        ArrayUtility.print(arrayTwo);&#10;&#10;        System.out.println();&#10;&#10;        System.out.print(&quot;Array Three: &quot;);&#10;        ArrayUtility.print(arrayThree);&#10;        System.out.print(&quot;Array Three Reversed: &quot;);&#10;        ArrayUtility.reverseTwo(arrayThree);&#10;        ArrayUtility.print(arrayThree);&#10;&#10;        assertEquals(10, arrayOne[0]);&#10;        assertEquals(9, arrayOne[1]);&#10;        assertEquals(8, arrayOne[2]);&#10;        assertEquals(7, arrayOne[3]);&#10;        assertEquals(6, arrayOne[4]);&#10;        assertEquals(5, arrayOne[5]);&#10;        assertEquals(4, arrayOne[6]);&#10;        assertEquals(3, arrayOne[7]);&#10;        assertEquals(2, arrayOne[8]);&#10;        assertEquals(1, arrayOne[9]);&#10;&#10;        assertEquals(16, arrayTwo[0]);&#10;        assertEquals(15, arrayTwo[1]);&#10;        assertEquals(8, arrayTwo[2]);&#10;&#10;    }&#10;&#10;    @org.junit.jupiter.api.Test&#10;    void linearSearchInt() {&#10;&#10;        assertFalse(ArrayUtility.linearSearchInt(arrayOne,14));&#10;        assertFalse(ArrayUtility.linearSearchInt(arrayOne, 11));&#10;        assertTrue(ArrayUtility.linearSearchInt(arrayOne, 10));&#10;        assertTrue(ArrayUtility.linearSearchInt(arrayOne, 1));&#10;        assertTrue(ArrayUtility.linearSearchInt(arrayOne, 6));&#10;&#10;        assertFalse(ArrayUtility.linearSearchInt(arrayTwo, 11));&#10;        assertFalse(ArrayUtility.linearSearchInt(arrayTwo, 17));&#10;        assertTrue(ArrayUtility.linearSearchInt(arrayTwo, 20));&#10;        assertTrue(ArrayUtility.linearSearchInt(arrayTwo, 12));&#10;        assertTrue(ArrayUtility.linearSearchInt(arrayTwo, 16));&#10;&#10;        assertFalse(ArrayUtility.linearSearchInt(arrayThree, 20));&#10;        assertFalse(ArrayUtility.linearSearchInt(arrayThree, 11));&#10;        assertFalse(ArrayUtility.linearSearchInt(arrayThree, 10));&#10;        assertTrue(ArrayUtility.linearSearchInt(arrayThree, 12));&#10;        assertTrue(ArrayUtility.linearSearchInt(arrayThree, 9));&#10;        assertTrue(ArrayUtility.linearSearchInt(arrayThree, 14));&#10;&#10;    }&#10;&#10;    @org.junit.jupiter.api.Test&#10;    void linearSearchString() {&#10;&#10;        assertTrue(ArrayUtility.linearSearchString(arrayFour, &quot;secret&quot;));&#10;        assertTrue(ArrayUtility.linearSearchString(arrayFour, &quot;What&quot;));&#10;        assertFalse(ArrayUtility.linearSearchString(arrayFour, &quot;what&quot;));&#10;        assertFalse(ArrayUtility.linearSearchString(arrayFour,&quot;the&quot;));&#10;        assertTrue(ArrayUtility.linearSearchString(arrayFour,&quot; the&quot;));&#10;        assertFalse(ArrayUtility.linearSearchString(arrayFour,&quot;sauce&quot;));&#10;        assertTrue(ArrayUtility.linearSearchString(arrayFour,&quot;sauCE&quot;));&#10;        assertTrue(ArrayUtility.linearSearchString(arrayFour,&quot;?&quot;));&#10;&#10;    }&#10;&#10;    @org.junit.jupiter.api.Test&#10;    void multiplyByTwo() {&#10;        ArrayUtility.multiplyByTwo(arrayOne);&#10;        ArrayUtility.multiplyByTwo(arrayTwo);&#10;        ArrayUtility.multiplyByTwo(arrayThree);&#10;&#10;        assertEquals(2, arrayOne[0]);&#10;        assertEquals(4, arrayOne[1]);&#10;        assertEquals(6, arrayOne[2]);&#10;        assertEquals(8, arrayOne[3]);&#10;        assertEquals(10, arrayOne[4]);&#10;        assertEquals(12, arrayOne[5]);&#10;        assertEquals(14, arrayOne[6]);&#10;        assertEquals(16, arrayOne[7]);&#10;        assertEquals(18, arrayOne[8]);&#10;        assertEquals(20, arrayOne[9]);&#10;&#10;        assertEquals(24, arrayTwo[0]);&#10;        assertEquals(26, arrayTwo[1]);&#10;        assertEquals(6, arrayTwo[2]);&#10;&#10;    }&#10;&#10;    @org.junit.jupiter.api.Test&#10;    void multiplyByN() {&#10;&#10;        ArrayUtility.multiplyByN(arrayOne, -1);&#10;        ArrayUtility.multiplyByN(arrayTwo, 3);&#10;        ArrayUtility.multiplyByN(arrayThree, 10);&#10;&#10;        assertEquals(-1, arrayOne[0]);&#10;        assertEquals(-2, arrayOne[1]);&#10;        assertEquals(-3, arrayOne[2]);&#10;        assertEquals(-4, arrayOne[3]);&#10;        assertEquals(-5, arrayOne[4]);&#10;        assertEquals(-6, arrayOne[5]);&#10;        assertEquals(-7, arrayOne[6]);&#10;        assertEquals(-8, arrayOne[7]);&#10;        assertEquals(-9, arrayOne[8]);&#10;        assertEquals(-10, arrayOne[9]);&#10;&#10;        assertEquals(36, arrayTwo[0]);&#10;        assertEquals(39, arrayTwo[1]);&#10;        assertEquals(9, arrayTwo[2]);&#10;&#10;        assertEquals(120, arrayThree[0]);&#10;        assertEquals(140, arrayThree[1]);&#10;        assertEquals(90, arrayThree[2]);&#10;    }&#10;&#10;    @org.junit.jupiter.api.Test&#10;    void testToString() {&#10;&#10;        String arrayOneString = ArrayUtility.toString(arrayOne);&#10;        String arrayTwoString = ArrayUtility.toString(arrayTwo);&#10;        String arrayThreeString = ArrayUtility.toString(arrayThree);&#10;&#10;        assertEquals(&quot;1, 2, 3, 4, 5, 6, 7, 8, 9, 10&quot;, arrayOneString);&#10;        assertEquals(&quot;12, 13, 3, 21, 18, 35, 20, 8, 15, 16&quot;, arrayTwoString);&#10;        assertEquals(&quot;12, 14, 9&quot;, arrayThreeString);&#10;    }&#10;&#10;    @org.junit.jupiter.api.Test&#10;    void twoSum() {&#10;&#10;        assertTrue(ArrayUtility.twoSum(arrayOne, 5));&#10;        assertTrue(ArrayUtility.twoSum(arrayOne, 10));&#10;        assertTrue(ArrayUtility.twoSum(arrayOne, 11));&#10;&#10;        assertFalse(ArrayUtility.twoSum(arrayOne, 0));&#10;        assertFalse(ArrayUtility.twoSum(arrayOne, 2));&#10;        assertFalse(ArrayUtility.twoSum(arrayOne, -11));&#10;        assertFalse(ArrayUtility.twoSum(arrayOne, 20));&#10;&#10;        assertFalse(ArrayUtility.twoSum(arrayTwo, 0));&#10;        assertFalse(ArrayUtility.twoSum(arrayTwo, 49));&#10;        assertFalse(ArrayUtility.twoSum(arrayTwo, 70));&#10;        assertTrue(ArrayUtility.twoSum(arrayTwo, 56));&#10;        assertTrue(ArrayUtility.twoSum(arrayTwo, 36));&#10;    }&#10;&#10;    @org.junit.jupiter.api.Test&#10;    void shiftRight() {&#10;&#10;        ArrayUtility.shiftRight(arrayOne);&#10;        assertTrue(arrayOne[0] == 10);&#10;        assertTrue(arrayOne[1] == 1);&#10;        assertTrue(arrayOne[arrayOne.length-1] == 9);&#10;&#10;        ArrayUtility.shiftRight(arrayOne);&#10;        assertTrue(arrayOne[0] == 9);&#10;        assertTrue(arrayOne[1] == 10);&#10;        assertTrue(arrayOne[arrayOne.length-1] == 8);&#10;&#10;        ArrayUtility.shiftRight(arrayOne);&#10;        assertTrue(arrayOne[0] == 8);&#10;        assertTrue(arrayOne[1] == 9);&#10;        assertTrue(arrayOne[arrayOne.length-1] == 7);&#10;&#10;        ArrayUtility.shiftRight(arrayOne);&#10;        assertTrue(arrayOne[0] == 7);&#10;        assertTrue(arrayOne[1] == 8);&#10;        assertTrue(arrayOne[arrayOne.length-1] == 6);&#10;&#10;        ArrayUtility.shiftRight(arrayOne);&#10;        assertTrue(arrayOne[0] == 6);&#10;        assertTrue(arrayOne[1] == 7);&#10;        assertTrue(arrayOne[arrayOne.length-1] == 5);&#10;&#10;        ArrayUtility.shiftRight(arrayOne);&#10;        assertTrue(arrayOne[0] == 5);&#10;        assertTrue(arrayOne[1] == 6);&#10;        assertTrue(arrayOne[arrayOne.length-1] == 4);&#10;&#10;        ArrayUtility.shiftRight(arrayOne);&#10;        assertTrue(arrayOne[0] == 4);&#10;        assertTrue(arrayOne[1] == 5);&#10;        assertTrue(arrayOne[arrayOne.length-1] == 3);&#10;&#10;        ArrayUtility.shiftRight(arrayOne);&#10;        assertTrue(arrayOne[0] == 3);&#10;        assertTrue(arrayOne[1] == 4);&#10;        assertTrue(arrayOne[arrayOne.length-1] == 2);&#10;&#10;        ArrayUtility.shiftRight(arrayOne);&#10;        assertTrue(arrayOne[0] == 2);&#10;        assertTrue(arrayOne[1] == 3);&#10;        assertTrue(arrayOne[arrayOne.length-1] == 1);&#10;&#10;        ArrayUtility.shiftRight(arrayOne);&#10;        assertTrue(arrayOne[0] == 1);&#10;        assertTrue(arrayOne[1] == 2);&#10;        assertTrue(arrayOne[arrayOne.length-1] == 10);&#10;&#10;        ArrayUtility.shiftRight(arrayOne);&#10;        assertTrue(arrayOne[0] == 10);&#10;        assertTrue(arrayOne[1] == 1);&#10;        assertTrue(arrayOne[arrayOne.length-1] == 9);&#10;&#10;    }&#10;&#10;    @org.junit.jupiter.api.Test&#10;    void shiftLeft() {&#10;&#10;        ArrayUtility.shiftLeft(arrayOne);&#10;        assertTrue(arrayOne[0] == 2);&#10;        assertTrue(arrayOne[1] == 3);&#10;        assertTrue(arrayOne[arrayOne.length-1] == 1);&#10;&#10;        ArrayUtility.shiftLeft(arrayOne);&#10;        assertTrue(arrayOne[0] == 3);&#10;        assertTrue(arrayOne[1] == 4);&#10;        assertTrue(arrayOne[arrayOne.length-1] == 2);&#10;&#10;        ArrayUtility.shiftLeft(arrayOne);&#10;        assertTrue(arrayOne[0] == 4);&#10;        assertTrue(arrayOne[1] == 5);&#10;        assertTrue(arrayOne[arrayOne.length-1] == 3);&#10;&#10;        ArrayUtility.shiftLeft(arrayOne);&#10;        assertTrue(arrayOne[0] == 5);&#10;        assertTrue(arrayOne[1] == 6);&#10;        assertTrue(arrayOne[arrayOne.length-1] == 4);&#10;&#10;        ArrayUtility.shiftLeft(arrayOne);&#10;        assertTrue(arrayOne[0] == 6);&#10;        assertTrue(arrayOne[1] == 7);&#10;        assertTrue(arrayOne[arrayOne.length-1] == 5);&#10;&#10;        ArrayUtility.shiftLeft(arrayOne);&#10;        assertTrue(arrayOne[0] == 7);&#10;        assertTrue(arrayOne[1] == 8);&#10;        assertTrue(arrayOne[arrayOne.length-1] == 6);&#10;&#10;        ArrayUtility.shiftLeft(arrayOne);&#10;        assertTrue(arrayOne[0] == 8);&#10;        assertTrue(arrayOne[1] == 9);&#10;        assertTrue(arrayOne[arrayOne.length-1] == 7);&#10;&#10;        ArrayUtility.shiftLeft(arrayOne);&#10;        assertTrue(arrayOne[0] == 9);&#10;        assertTrue(arrayOne[1] == 10);&#10;        assertTrue(arrayOne[arrayOne.length-1] == 8);&#10;&#10;        ArrayUtility.shiftLeft(arrayOne);&#10;        assertTrue(arrayOne[0] == 10);&#10;        assertTrue(arrayOne[1] == 1);&#10;        assertTrue(arrayOne[arrayOne.length-1] == 9);&#10;&#10;        ArrayUtility.shiftLeft(arrayOne);&#10;        assertTrue(arrayOne[0] == 1);&#10;        assertTrue(arrayOne[1] == 2);&#10;        assertTrue(arrayOne[arrayOne.length-1] == 10);&#10;&#10;        ArrayUtility.shiftLeft(arrayOne);&#10;        assertTrue(arrayOne[0] == 2);&#10;        assertTrue(arrayOne[1] == 3);&#10;        assertTrue(arrayOne[arrayOne.length-1] == 1);&#10;&#10;    }&#10;&#10;    @org.junit.jupiter.api.Test&#10;    void shiftRightNTimes() {&#10;&#10;        ArrayUtility.shiftRightNTimes(arrayOne,2);&#10;        assertTrue(arrayOne[0] == 9);&#10;        assertTrue(arrayOne[1] == 10);&#10;        assertTrue(arrayOne[arrayOne.length-1] == 8);&#10;&#10;        ArrayUtility.shiftRightNTimes(arrayOne,3);&#10;        assertTrue(arrayOne[0] == 6);&#10;        assertTrue(arrayOne[1] == 7);&#10;        assertTrue(arrayOne[arrayOne.length-1] == 5);&#10;&#10;    }&#10;&#10;    @org.junit.jupiter.api.Test&#10;    void shiftLeftNTimes() {&#10;&#10;        ArrayUtility.shiftLeftNTimes(arrayOne,1);&#10;        assertTrue(arrayOne[0] == 2);&#10;        assertTrue(arrayOne[1] == 3);&#10;        assertTrue(arrayOne[arrayOne.length-1] == 1);&#10;&#10;        ArrayUtility.shiftLeftNTimes(arrayOne,3);&#10;        assertTrue(arrayOne[0] == 5);&#10;        assertTrue(arrayOne[1] == 6);&#10;        assertTrue(arrayOne[arrayOne.length-1] == 4);&#10;&#10;    }&#10;}" />
+          <placement>INTER_LINE</placement>
+          <option name="timeStamp" value="10" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/ArrayUtilityTest.java</url>
+          <line>440</line>
+          <option name="timeStamp" value="11" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-method">
+          <url>file://$PROJECT_DIR$/src/ArrayUtilityTest.java</url>
+          <line>40</line>
+          <properties class="ArrayUtilityTest" method="sum">
+            <option name="EMULATED" value="true" />
+            <option name="WATCH_EXIT" value="false" />
+          </properties>
+          <option name="timeStamp" value="12" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
   </component>
 </project>
